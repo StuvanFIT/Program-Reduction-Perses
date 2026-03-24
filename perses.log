@@ -1,0 +1,422 @@
+00:00 INFO The command-line options are: --append-to-progress-dump-file "true" --call-creduce "false" --call-formatter "false" --creduce-cmd "creduce" --default-list-minimizer-for-hdd "CDD" --default-list-minimizer-for-kleene "DFS" --default-sha-alg-type "SHA256" --deps "[]" --edit-caching "true" --enable-latra "true" --enable-lightweight-refreshing "true" --enable-line-slicer "false" --enable-lpr "false" --enable-token-slicer "false" --enable-trec "true" --enable-tree-slicer "false" --enable-vulcan "false" --fixpoint "false" --format-cmd "" --fully-deterministic-mode "false" --global-caching "false" --global-fixpoint "false" --help "false" --hide-timestamps "false" --input-file "failing.c" --keep-reduction-history "false" --lang "" --language-ext-jars "[]" --latra-fixpoint "true" --latra-transformation-list-minimizer "WPROBDD" --list-algs "false" --list-langs "false" --list-parser-facades "false" --list-verbosity-levels "false" --lpr-fixpoint "false" --max-bfs-depth-for-regular-rule-node "5" --max-edit-count-for-regular-rule-node "100" --max-slicing-window-size "14" --min-slicing-window-size "1" --non-deletion-iteration-limit "10" --on-demand-coarse-grit-reducer-annotations "[]" --on-demand-fine-grit-reducer-annotations "[]" --on-demand-medium-grit-reducer-annotations "[]" --parser-facade-class-name "" --pass-level-caching "true" --query-cache-refresh-threshold "0" --query-cache-type "CONTENT_SHA_HASH_FORMAT" --query-caching "TRUE" --reparse-each-iteration "true" --script-execution-keep-waiting-after-timeout "true" --script-execution-timeout-in-seconds "600" --stop-at-first-compatible-child-for-regular-rule-node "false" --test-script "wrapper_test.sh" --threads "auto" --underlying-lexer-class-for-dyck "" --verbosity "INFO" --version "false" --vulcan-fixpoint "false" --window-size "4"
+00:00 SEVERE Failed to load the class of the parser facade org.perses.grammar.sql.tidb.TiDBParserFacade for LanguageTiDB{name=tidb, extensions=[tidb], defaultCodeFormatControl=COMPACT_ORIG_FORMAT}
+org.perses.grammar.sql.tidb.TiDBParserFacade
+00:00 INFO The reduction process started at 14:55:43 2026/03/24
+00:00 INFO Reduction Started. #tokens=158 extraData=Parser Facade: class org.perses.grammar.c.PnfCParserFacade
+00:00 INFO Cache setting: query-caching=enabled, edit-caching=enabled, query-cache-type=CONTENT_SHA_HASH_FORMAT
+00:00 INFO The sanity check result is: Passing
+00:00 INFO The number of lexemes in PersesTokenFactory is 35
+00:00 INFO The reducer execution plan is listed below.
+    node_priority-dfs
+    fixpoint (10) {
+        if (token_canonicalizer) {
+            fixpoint (smaller) {
+                node_priority-dfs
+            }
+        }
+    }
+    fixpoint (10) {
+        if (FineGritLatraReducer) {
+            node_priority-dfs
+        }
+    }
+
+
+00:00 INFO Rebuilding spar-tree: The spartree is not dirty, and thus the rebuilding is skipped.
+00:00 INFO FixPt[1][node_priority-dfs] New fixpoint iteration started. #Tokens=158
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(2,antlr=kleene_plus__translationUnit_3,#children=7,#tokens=158)
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0-6]#7. Global ratio:158/158=100.00%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Testing the empty input. Global ratio:158/158=100.00%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0-6]#7: Uninteresting. Local ratio: 7/7=100.00%. Global ratio:158/158=100.00%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [4-6]#3: Uninteresting. Local ratio: 7/7=100.00%. Global ratio:158/158=100.00%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [6]#1: Uninteresting. Local ratio: 7/7=100.00%. Global ratio:158/158=100.00%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [4-5]#2: Uninteresting. Local ratio: 7/7=100.00%. Global ratio:158/158=100.00%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [5]#1: Interesting. Local ratio: 7/7=100.00%. Global ratio:158/158=100.00%
+00:00 INFO FixPt[1][node_priority-dfs] New minimal, delete 15 tokens, ratio=143/158=90.51%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [4]#1: Uninteresting. Local ratio: 6/7=85.71%. Global ratio:143/158=90.51%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0-3]#4: Uninteresting. Local ratio: 6/7=85.71%. Global ratio:143/158=90.51%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [2-3]#2: Uninteresting. Local ratio: 6/7=85.71%. Global ratio:143/158=90.51%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [3]#1: Uninteresting. Local ratio: 6/7=85.71%. Global ratio:143/158=90.51%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [2]#1: Uninteresting. Local ratio: 6/7=85.71%. Global ratio:143/158=90.51%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0-1]#2: Uninteresting. Local ratio: 6/7=85.71%. Global ratio:143/158=90.51%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [1]#1: Uninteresting. Local ratio: 6/7=85.71%. Global ratio:143/158=90.51%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0]#1: Interesting. Local ratio: 6/7=85.71%. Global ratio:143/158=90.51%
+00:00 INFO FixPt[1][node_priority-dfs] New minimal, delete 1 tokens, ratio=142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[1-4,6]#5. Local ratio: 5/7=71.43%. Global ratio:142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 2: queue=0, delete 16 tokens, ratio=142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(10,antlr=functionDefinition,#children=3,#tokens=64)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 10: queue=4, delete 0 tokens, ratio=142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(13,antlr=compoundStatement,#children=3,#tokens=60)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 13: queue=6, delete 0 tokens, ratio=142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(15,antlr=optional__compoundStatement_1,#children=1,#tokens=58)
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0]#1. Global ratio:142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Testing the empty input. Global ratio:142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0]#1: Uninteresting. Local ratio: 1/1=100.00%. Global ratio:142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[0]#1. Local ratio: 1/1=100.00%. Global ratio:142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 15: queue=8, delete 0 tokens, ratio=142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(18,antlr=kleene_plus__blockItemList_3,#children=8,#tokens=58)
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0-7]#8. Global ratio:142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Testing the empty input. Global ratio:142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0-7]#8: Uninteresting. Local ratio: 8/8=100.00%. Global ratio:142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [4-7]#4: Uninteresting. Local ratio: 8/8=100.00%. Global ratio:142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [6-7]#2: Uninteresting. Local ratio: 8/8=100.00%. Global ratio:142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [7]#1: Interesting. Local ratio: 8/8=100.00%. Global ratio:142/158=89.87%
+00:00 INFO FixPt[1][node_priority-dfs] New minimal, delete 3 tokens, ratio=139/158=87.97%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [6]#1: Uninteresting. Local ratio: 7/8=87.50%. Global ratio:139/158=87.97%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [4-5]#2: Interesting. Local ratio: 7/8=87.50%. Global ratio:139/158=87.97%
+00:00 INFO FixPt[1][node_priority-dfs] New minimal, delete 17 tokens, ratio=122/158=77.22%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0-3]#4: Uninteresting. Local ratio: 5/8=62.50%. Global ratio:122/158=77.22%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [2-3]#2: Interesting. Local ratio: 5/8=62.50%. Global ratio:122/158=77.22%
+00:00 INFO FixPt[1][node_priority-dfs] New minimal, delete 18 tokens, ratio=104/158=65.82%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0-1]#2: Uninteresting. Local ratio: 3/8=37.50%. Global ratio:104/158=65.82%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [1]#1: Interesting. Local ratio: 3/8=37.50%. Global ratio:104/158=65.82%
+00:00 INFO FixPt[1][node_priority-dfs] New minimal, delete 8 tokens, ratio=96/158=60.76%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0]#1: Uninteresting. Local ratio: 2/8=25.00%. Global ratio:96/158=60.76%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[0,6]#2. Local ratio: 2/8=25.00%. Global ratio:96/158=60.76%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 18: queue=8, delete 46 tokens, ratio=96/158=60.76%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(757,antlr=functionDefinition,#children=3,#tokens=23)
+00:00 INFO FixPt[1][node_priority-dfs] New minimal, delete 22 tokens, ratio=74/158=46.84%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 757: queue=9, delete 22 tokens, ratio=74/158=46.84%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(597,antlr=functionDefinition,#children=3,#tokens=23)
+00:00 INFO FixPt[1][node_priority-dfs] New minimal, delete 23 tokens, ratio=51/158=32.28%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 597: queue=9, delete 23 tokens, ratio=51/158=32.28%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(1007,antlr=functionDefinition,#children=3,#tokens=16)
+00:00 INFO FixPt[1][node_priority-dfs] New minimal, delete 16 tokens, ratio=35/158=22.15%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 1007: queue=8, delete 16 tokens, ratio=35/158=22.15%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(917,antlr=functionDefinition,#children=3,#tokens=16)
+00:00 INFO FixPt[1][node_priority-dfs] New minimal, delete 15 tokens, ratio=20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 917: queue=7, delete 15 tokens, ratio=20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(55,antlr=aux_rule__declaration_3,#children=3,#tokens=7)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 55: queue=7, delete 0 tokens, ratio=20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(463,antlr=aux_rule__declaration_3,#children=3,#tokens=5)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 463: queue=9, delete 0 tokens, ratio=20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(57,antlr=optional__declaration_2,#children=1,#tokens=5)
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0]#1. Global ratio:20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Testing the empty input. Global ratio:20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0]#1: Uninteresting. Local ratio: 1/1=100.00%. Global ratio:20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[0]#1. Local ratio: 1/1=100.00%. Global ratio:20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 57: queue=11, delete 0 tokens, ratio=20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(60,antlr=initDeclarator,#children=2,#tokens=5)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 60: queue=11, delete 0 tokens, ratio=20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(62,antlr=optional__initDeclarator_2,#children=1,#tokens=4)
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0]#1. Global ratio:20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Testing the empty input. Global ratio:20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0]#1: Uninteresting. Local ratio: 1/1=100.00%. Global ratio:20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[0]#1. Local ratio: 1/1=100.00%. Global ratio:20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 62: queue=12, delete 0 tokens, ratio=20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(63,antlr=aux_rule__initDeclarator_1,#children=2,#tokens=4)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 63: queue=12, delete 0 tokens, ratio=20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(499,antlr=directDeclarator,#children=2,#tokens=3)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 499: queue=13, delete 0 tokens, ratio=20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(465,antlr=optional__declaration_2,#children=1,#tokens=3)
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0]#1. Global ratio:20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Testing the empty input. Global ratio:20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0]#1: Uninteresting. Local ratio: 1/1=100.00%. Global ratio:20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[0]#1. Local ratio: 1/1=100.00%. Global ratio:20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 465: queue=14, delete 0 tokens, ratio=20/158=12.66%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(468,antlr=initDeclarator,#children=2,#tokens=3)
+00:00 INFO FixPt[1][node_priority-dfs] New minimal, delete 2 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 468: queue=14, delete 2 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(77,antlr=multiplicativeExpression,#children=2,#tokens=3)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 77: queue=14, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(501,antlr=kleene_star__directDeclarator_7,#children=1,#tokens=2)
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0]#1. Global ratio:18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Testing the empty input. Global ratio:18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0]#1: Uninteresting. Local ratio: 1/1=100.00%. Global ratio:18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[0]#1. Local ratio: 1/1=100.00%. Global ratio:18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 501: queue=15, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(503,antlr=aux_rule__directDeclarator_15,#children=2,#tokens=2)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 503: queue=15, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(79,antlr=kleene_star__multiplicativeExpression_1,#children=1,#tokens=2)
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0]#1. Global ratio:18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Testing the empty input. Global ratio:18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0]#1: Uninteresting. Local ratio: 1/1=100.00%. Global ratio:18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[0]#1. Local ratio: 1/1=100.00%. Global ratio:18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 79: queue=16, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(80,antlr=aux_rule__multiplicativeExpression_2,#children=2,#tokens=2)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 80: queue=16, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(931,antlr=Semi,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 931: queue=17, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(810,antlr=Semi,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 810: queue=16, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(507,antlr=Identifier,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 507: queue=15, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(506,antlr=RightParen,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 506: queue=14, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(504,antlr=LeftParen,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 504: queue=13, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(494,antlr=Identifier,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 494: queue=12, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(466,antlr=Semi,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 466: queue=11, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(464,antlr=declarationSpecifiers,#children=1,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 464: queue=10, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(498,antlr=Int,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 498: queue=10, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(96,antlr=Identifier,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 96: queue=9, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(93,antlr=Identifier,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 93: queue=8, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(88,antlr=Div,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 88: queue=7, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(87,antlr=Constant,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 87: queue=6, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(64,antlr=Assign,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 64: queue=5, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(58,antlr=Semi,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 58: queue=4, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(56,antlr=declarationSpecifiers,#children=1,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 56: queue=3, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(100,antlr=Int,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 100: queue=3, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(16,antlr=RightBrace,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 16: queue=2, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(14,antlr=LeftBrace,#children=0,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 14: queue=1, delete 0 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] Reduce Node(11,antlr=optional__functionDefinition_2,#children=1,#tokens=1)
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0]#1. Global ratio:18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Testing the empty input. Global ratio:18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Try deleting [0]#1: Interesting. Local ratio: 1/1=100.00%. Global ratio:18/158=11.39%
+00:00 INFO FixPt[1][node_priority-dfs] New minimal, delete 1 tokens, ratio=17/158=10.76%
+00:00 INFO FixPt[1][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[]#0. Local ratio: 0/1=0.00%. Global ratio:17/158=10.76%
+00:00 INFO FixPt[1][node_priority-dfs] Finished node 11: queue=0, delete 1 tokens, ratio=17/158=10.76%
+00:00 INFO FixPt[1][node_priority-dfs] Fixpoint iteration finished, delete 141 tokens, ratio=17/158=10.76%
+00:00 INFO FixPt[2][token_canonicalizer] New fixpoint iteration started. #Tokens=17
+00:00 INFO FixPt[2][token_canonicalizer] Fixpoint iteration finished, delete 0 tokens, ratio=17/158=10.76%
+00:00 INFO FixPt[3][FineGritLatraReducer] New fixpoint iteration started. #Tokens=17
+00:00 INFO FixPt[3][FineGritLatraReducer] For c, there are 46 transformations.
+00:00 INFO FixPt[3][FineGritLatraReducer] Reparsing the best spartree to faithfully reflect the syntactic structure.
+00:00 INFO FixPt[3][FineGritLatraReducer] New minimal, delete 0 tokens, ratio=17/158=10.76%
+00:00 INFO FixPt[3][FineGritLatraReducer][AggregateStructToScalar1ArgTransformation] Found matches: 0 in transformation AggregateStructToScalar1ArgTransformation
+00:00 INFO FixPt[3][FineGritLatraReducer][AggregateStructToScalar2ArgsTransformation] Found matches: 0 in transformation AggregateStructToScalar2ArgsTransformation
+00:00 INFO FixPt[3][FineGritLatraReducer][DivideOperationSimplification] Found matches: 0 in transformation DivideOperationSimplification
+00:00 INFO FixPt[3][FineGritLatraReducer][MultiplyOperationSimplification] Found matches: 0 in transformation MultiplyOperationSimplification
+00:00 INFO FixPt[3][FineGritLatraReducer][MinusOperationSimplification] Found matches: 0 in transformation MinusOperationSimplification
+00:00 INFO FixPt[3][FineGritLatraReducer][PlusOperationSimplification] Found matches: 0 in transformation PlusOperationSimplification
+00:00 INFO FixPt[3][FineGritLatraReducer][LocalToGlobalTransformation] Found matches: 1 in transformation LocalToGlobalTransformation
+00:00 INFO FixPt[3][FineGritLatraReducer][LocalToGlobalTransformation] Built a LatraGeneralActionSet subroot(id=1117,#3) in LocalToGlobalTransformation
+00:00 INFO FixPt[3][FineGritLatraReducer][LocalToGlobalTransformation] Found a best edit. Updating the tree.
+00:00 INFO FixPt[3][FineGritLatraReducer] New minimal, delete -1 tokens, ratio=18/158=11.39%
+00:00 INFO FixPt[3][FineGritLatraReducer][UnionToStruct] Found matches: 0 in transformation UnionToStruct
+00:00 INFO FixPt[3][FineGritLatraReducer][VoidReturnFunctionDeclLatraTransformation] Found matches: 0 in transformation VoidReturnFunctionDeclLatraTransformation
+00:00 INFO FixPt[3][FineGritLatraReducer][VoidReturnFunctionDefLatraTransformation] Found matches: 0 in transformation VoidReturnFunctionDefLatraTransformation
+00:00 INFO FixPt[3][FineGritLatraReducer][FunctionInlining4Args] Found matches: 0 in transformation FunctionInlining4Args
+00:00 INFO FixPt[3][FineGritLatraReducer][FunctionInlining4ArgsNoType] Found matches: 0 in transformation FunctionInlining4ArgsNoType
+00:00 INFO FixPt[3][FineGritLatraReducer][FunctionInliningLatraTransformation] Found matches: 0 in transformation FunctionInliningLatraTransformation
+00:00 INFO FixPt[3][FineGritLatraReducer][FunctionInlining3ArgsNoType] Found matches: 0 in transformation FunctionInlining3ArgsNoType
+00:00 INFO FixPt[3][FineGritLatraReducer][FunctionInlining2Args] Found matches: 0 in transformation FunctionInlining2Args
+00:00 INFO FixPt[3][FineGritLatraReducer][FunctionInlining2ArgsNoType] Found matches: 0 in transformation FunctionInlining2ArgsNoType
+00:00 INFO FixPt[3][FineGritLatraReducer][FunctionInlining1Arg] Found matches: 0 in transformation FunctionInlining1Arg
+00:00 INFO FixPt[3][FineGritLatraReducer][FunctionInlining1ArgNoType] Found matches: 0 in transformation FunctionInlining1ArgNoType
+00:00 INFO FixPt[3][FineGritLatraReducer][FunctionInliningNoArg] Found matches: 0 in transformation FunctionInliningNoArg
+00:00 INFO FixPt[3][FineGritLatraReducer][LiftAssignmentExpr] Found matches: 0 in transformation LiftAssignmentExpr
+00:00 INFO FixPt[3][FineGritLatraReducer][CopyPropagation] Found matches: 1 in transformation CopyPropagation
+00:00 INFO FixPt[3][FineGritLatraReducer][CallExprToValue] Found matches: 0 in transformation CallExprToValue
+00:00 INFO FixPt[3][FineGritLatraReducer][ReplaceCallExpr1Arg] Found matches: 0 in transformation ReplaceCallExpr1Arg
+00:00 INFO FixPt[3][FineGritLatraReducer][ReplaceCallExpr2Arg] Found matches: 0 in transformation ReplaceCallExpr2Arg
+00:00 INFO FixPt[3][FineGritLatraReducer][ReplaceCallExpr3Arg] Found matches: 0 in transformation ReplaceCallExpr3Arg
+00:00 INFO FixPt[3][FineGritLatraReducer][SimplifyCallExpr] Found matches: 0 in transformation SimplifyCallExpr
+00:00 INFO FixPt[3][FineGritLatraReducer][SimplifyIf] Found matches: 0 in transformation SimplifyIf
+00:00 INFO FixPt[3][FineGritLatraReducer][SimplifyIf2] Found matches: 0 in transformation SimplifyIf2
+00:00 INFO FixPt[3][FineGritLatraReducer][ReduceArrayDim3] Found matches: 0 in transformation ReduceArrayDim3
+00:00 INFO FixPt[3][FineGritLatraReducer][ReduceArrayDim2] Found matches: 0 in transformation ReduceArrayDim2
+00:00 INFO FixPt[3][FineGritLatraReducer][ReduceArrayDim] Found matches: 0 in transformation ReduceArrayDim
+00:00 INFO FixPt[3][FineGritLatraReducer][MoveFuncDefToDecl] Found matches: 0 in transformation MoveFuncDefToDecl
+00:00 INFO FixPt[3][FineGritLatraReducer][MoveFuncDefToDecl2] Found matches: 0 in transformation MoveFuncDefToDecl2
+00:00 INFO FixPt[3][FineGritLatraReducer][MoveFuncDefToDeclNoParam] Found matches: 1 in transformation MoveFuncDefToDeclNoParam
+00:00 INFO FixPt[3][FineGritLatraReducer][MoveFuncDefToDeclNoParam] Exception: There must be at least one match for this transformation MoveFuncDefToDeclNoParam
+00:00 INFO FixPt[3][FineGritLatraReducer][MoveFuncDefToDeclNoParam2] Found matches: 0 in transformation MoveFuncDefToDeclNoParam2
+00:00 INFO FixPt[3][FineGritLatraReducer][SimplifyComma] Found matches: 0 in transformation SimplifyComma
+00:00 INFO FixPt[3][FineGritLatraReducer][TypeDefTransform] Found matches: 0 in transformation TypeDefTransform
+00:00 INFO FixPt[3][FineGritLatraReducer][EmptyStructToInt] Found matches: 0 in transformation EmptyStructToInt
+00:00 INFO FixPt[3][FineGritLatraReducer][RemoveAssignment] Found matches: 0 in transformation RemoveAssignment
+00:00 INFO FixPt[3][FineGritLatraReducer][RemoveAddrTaken] Found matches: 0 in transformation RemoveAddrTaken
+00:00 INFO FixPt[3][FineGritLatraReducer][ReplaceArrayAccessWithIndex] Found matches: 0 in transformation ReplaceArrayAccessWithIndex
+00:00 INFO FixPt[3][FineGritLatraReducer][SimplifyUnionDecl] Found matches: 0 in transformation SimplifyUnionDecl
+00:00 INFO FixPt[3][FineGritLatraReducer][SimplifyStructDecl] Found matches: 0 in transformation SimplifyStructDecl
+00:00 INFO FixPt[3][FineGritLatraReducer][ReplaceDefByDecl] Found matches: 0 in transformation ReplaceDefByDecl
+00:00 INFO FixPt[3][FineGritLatraReducer][CombineLocalVarDecl] Found matches: 0 in transformation CombineLocalVarDecl
+00:00 INFO FixPt[3][FineGritLatraReducer][UnifyFunctionDecl] Found matches: 0 in transformation UnifyFunctionDecl
+00:00 INFO FixPt[3][FineGritLatraReducer] Fixpoint iteration finished, delete -1 tokens, ratio=18/158=11.39%
+00:00 INFO Rebuilding spar-tree: The spartree is rebuilt.
+00:00 INFO FixPt[4][node_priority-dfs] New fixpoint iteration started. #Tokens=17
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25562,antlr=kleene_plus__translationUnit_3,#children=4,#tokens=17)
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0-3]#4. Global ratio:17/158=10.76%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Testing the empty input. Global ratio:17/158=10.76%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [0-3]#4: Uninteresting. Local ratio: 4/4=100.00%. Global ratio:17/158=10.76%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [2-3]#2: Uninteresting. Local ratio: 4/4=100.00%. Global ratio:17/158=10.76%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [3]#1: Uninteresting. Local ratio: 4/4=100.00%. Global ratio:17/158=10.76%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [2]#1: Interesting. Local ratio: 4/4=100.00%. Global ratio:17/158=10.76%
+00:00 INFO FixPt[4][node_priority-dfs] New minimal, delete 1 tokens, ratio=16/158=10.13%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [0-1]#2: Uninteresting. Local ratio: 3/4=75.00%. Global ratio:16/158=10.13%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [1]#1: Interesting. Local ratio: 3/4=75.00%. Global ratio:16/158=10.13%
+00:00 INFO FixPt[4][node_priority-dfs] New minimal, delete 1 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [0]#1: Uninteresting. Local ratio: 2/4=50.00%. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[0,3]#2. Local ratio: 2/4=50.00%. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25562: queue=0, delete 2 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25567,antlr=functionDefinition,#children=2,#tokens=12)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25567: queue=1, delete 0 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25569,antlr=compoundStatement,#children=3,#tokens=9)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25569: queue=2, delete 0 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25571,antlr=optional__compoundStatement_1,#children=1,#tokens=7)
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0]#1. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Testing the empty input. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [0]#1: Uninteresting. Local ratio: 1/1=100.00%. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[0]#1. Local ratio: 1/1=100.00%. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25571: queue=4, delete 0 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25574,antlr=kleene_plus__blockItemList_3,#children=1,#tokens=7)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25574: queue=4, delete 0 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25577,antlr=aux_rule__declaration_3,#children=3,#tokens=7)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25577: queue=4, delete 0 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25579,antlr=optional__declaration_2,#children=1,#tokens=5)
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0]#1. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Testing the empty input. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [0]#1: Uninteresting. Local ratio: 1/1=100.00%. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[0]#1. Local ratio: 1/1=100.00%. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25579: queue=6, delete 0 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25582,antlr=initDeclarator,#children=2,#tokens=5)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25582: queue=6, delete 0 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25584,antlr=optional__initDeclarator_2,#children=1,#tokens=4)
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0]#1. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Testing the empty input. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [0]#1: Uninteresting. Local ratio: 1/1=100.00%. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[0]#1. Local ratio: 1/1=100.00%. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25584: queue=7, delete 0 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25585,antlr=aux_rule__initDeclarator_1,#children=2,#tokens=4)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25585: queue=7, delete 0 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25635,antlr=aux_rule__declaration_3,#children=2,#tokens=3)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25635: queue=8, delete 0 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25623,antlr=directDeclarator,#children=2,#tokens=3)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25623: queue=9, delete 0 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25599,antlr=multiplicativeExpression,#children=2,#tokens=3)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25599: queue=10, delete 0 tokens, ratio=15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25636,antlr=declarationSpecifiers,#children=2,#tokens=2)
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0-1]#2. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Testing the empty input. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [0-1]#2: Uninteresting. Local ratio: 2/2=100.00%. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [1]#1: Skipped. Local ratio: 2/2=100.00%. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [0]#1: Interesting. Local ratio: 2/2=100.00%. Global ratio:15/158=9.49%
+00:00 INFO FixPt[4][node_priority-dfs] New minimal, delete 1 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[1]#1. Local ratio: 1/2=50.00%. Global ratio:14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25636: queue=11, delete 1 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25625,antlr=kleene_star__directDeclarator_7,#children=1,#tokens=2)
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0]#1. Global ratio:14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Testing the empty input. Global ratio:14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [0]#1: Uninteresting. Local ratio: 1/1=100.00%. Global ratio:14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[0]#1. Local ratio: 1/1=100.00%. Global ratio:14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25625: queue=11, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25627,antlr=aux_rule__directDeclarator_15,#children=2,#tokens=2)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25627: queue=11, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25601,antlr=kleene_star__multiplicativeExpression_1,#children=1,#tokens=2)
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer starts. Input=[0]#1. Global ratio:14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Testing the empty input. Global ratio:14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Try deleting [0]#1: Uninteresting. Local ratio: 1/1=100.00%. Global ratio:14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs][DFS] Minimizer DfsListMinimizer ends. Result=[0]#1. Local ratio: 1/1=100.00%. Global ratio:14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25601: queue=12, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25602,antlr=aux_rule__multiplicativeExpression_2,#children=2,#tokens=2)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25602: queue=12, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25643,antlr=Identifier,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25643: queue=13, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25637,antlr=Semi,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25637: queue=12, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25631,antlr=Identifier,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25631: queue=11, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25630,antlr=RightParen,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25630: queue=10, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25628,antlr=LeftParen,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25628: queue=9, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25618,antlr=Identifier,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25618: queue=8, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25615,antlr=Identifier,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25615: queue=7, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25610,antlr=Div,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25610: queue=6, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25609,antlr=Constant,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25609: queue=5, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25586,antlr=Assign,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25586: queue=4, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25580,antlr=Semi,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25580: queue=3, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25578,antlr=declarationSpecifiers,#children=1,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25578: queue=2, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25622,antlr=Int,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25622: queue=2, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25572,antlr=RightBrace,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25572: queue=1, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Reduce Node(25570,antlr=LeftBrace,#children=0,#tokens=1)
+00:00 INFO FixPt[4][node_priority-dfs] Finished node 25570: queue=0, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[4][node_priority-dfs] Fixpoint iteration finished, delete 3 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[5][FineGritLatraReducer] New fixpoint iteration started. #Tokens=14
+00:00 INFO FixPt[5][FineGritLatraReducer] For c, there are 46 transformations.
+00:00 INFO FixPt[5][FineGritLatraReducer] Reparsing the best spartree to faithfully reflect the syntactic structure.
+00:00 INFO FixPt[5][FineGritLatraReducer] New minimal, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO FixPt[5][FineGritLatraReducer][AggregateStructToScalar1ArgTransformation] Found matches: 0 in transformation AggregateStructToScalar1ArgTransformation
+00:00 INFO FixPt[5][FineGritLatraReducer][AggregateStructToScalar2ArgsTransformation] Found matches: 0 in transformation AggregateStructToScalar2ArgsTransformation
+00:00 INFO FixPt[5][FineGritLatraReducer][DivideOperationSimplification] Found matches: 0 in transformation DivideOperationSimplification
+00:00 INFO FixPt[5][FineGritLatraReducer][MultiplyOperationSimplification] Found matches: 0 in transformation MultiplyOperationSimplification
+00:00 INFO FixPt[5][FineGritLatraReducer][MinusOperationSimplification] Found matches: 0 in transformation MinusOperationSimplification
+00:00 INFO FixPt[5][FineGritLatraReducer][PlusOperationSimplification] Found matches: 0 in transformation PlusOperationSimplification
+00:00 INFO FixPt[5][FineGritLatraReducer][LocalToGlobalTransformation] Found matches: 0 in transformation LocalToGlobalTransformation
+00:00 INFO FixPt[5][FineGritLatraReducer][UnionToStruct] Found matches: 0 in transformation UnionToStruct
+00:00 INFO FixPt[5][FineGritLatraReducer][VoidReturnFunctionDeclLatraTransformation] Found matches: 0 in transformation VoidReturnFunctionDeclLatraTransformation
+00:00 INFO FixPt[5][FineGritLatraReducer][VoidReturnFunctionDefLatraTransformation] Found matches: 0 in transformation VoidReturnFunctionDefLatraTransformation
+00:00 INFO FixPt[5][FineGritLatraReducer][FunctionInlining4Args] Found matches: 0 in transformation FunctionInlining4Args
+00:00 INFO FixPt[5][FineGritLatraReducer][FunctionInlining4ArgsNoType] Found matches: 0 in transformation FunctionInlining4ArgsNoType
+00:00 INFO FixPt[5][FineGritLatraReducer][FunctionInliningLatraTransformation] Found matches: 0 in transformation FunctionInliningLatraTransformation
+00:00 INFO FixPt[5][FineGritLatraReducer][FunctionInlining3ArgsNoType] Found matches: 0 in transformation FunctionInlining3ArgsNoType
+00:00 INFO FixPt[5][FineGritLatraReducer][FunctionInlining2Args] Found matches: 0 in transformation FunctionInlining2Args
+00:00 INFO FixPt[5][FineGritLatraReducer][FunctionInlining2ArgsNoType] Found matches: 0 in transformation FunctionInlining2ArgsNoType
+00:00 INFO FixPt[5][FineGritLatraReducer][FunctionInlining1Arg] Found matches: 0 in transformation FunctionInlining1Arg
+00:00 INFO FixPt[5][FineGritLatraReducer][FunctionInlining1ArgNoType] Found matches: 0 in transformation FunctionInlining1ArgNoType
+00:00 INFO FixPt[5][FineGritLatraReducer][FunctionInliningNoArg] Found matches: 0 in transformation FunctionInliningNoArg
+00:00 INFO FixPt[5][FineGritLatraReducer][LiftAssignmentExpr] Found matches: 0 in transformation LiftAssignmentExpr
+00:00 INFO FixPt[5][FineGritLatraReducer][CopyPropagation] Found matches: 1 in transformation CopyPropagation
+00:00 INFO FixPt[5][FineGritLatraReducer][CallExprToValue] Found matches: 0 in transformation CallExprToValue
+00:00 INFO FixPt[5][FineGritLatraReducer][ReplaceCallExpr1Arg] Found matches: 0 in transformation ReplaceCallExpr1Arg
+00:00 INFO FixPt[5][FineGritLatraReducer][ReplaceCallExpr2Arg] Found matches: 0 in transformation ReplaceCallExpr2Arg
+00:00 INFO FixPt[5][FineGritLatraReducer][ReplaceCallExpr3Arg] Found matches: 0 in transformation ReplaceCallExpr3Arg
+00:00 INFO FixPt[5][FineGritLatraReducer][SimplifyCallExpr] Found matches: 0 in transformation SimplifyCallExpr
+00:00 INFO FixPt[5][FineGritLatraReducer][SimplifyIf] Found matches: 0 in transformation SimplifyIf
+00:00 INFO FixPt[5][FineGritLatraReducer][SimplifyIf2] Found matches: 0 in transformation SimplifyIf2
+00:00 INFO FixPt[5][FineGritLatraReducer][ReduceArrayDim3] Found matches: 0 in transformation ReduceArrayDim3
+00:00 INFO FixPt[5][FineGritLatraReducer][ReduceArrayDim2] Found matches: 0 in transformation ReduceArrayDim2
+00:00 INFO FixPt[5][FineGritLatraReducer][ReduceArrayDim] Found matches: 0 in transformation ReduceArrayDim
+00:00 INFO FixPt[5][FineGritLatraReducer][MoveFuncDefToDecl] Found matches: 0 in transformation MoveFuncDefToDecl
+00:00 INFO FixPt[5][FineGritLatraReducer][MoveFuncDefToDecl2] Found matches: 0 in transformation MoveFuncDefToDecl2
+00:00 INFO FixPt[5][FineGritLatraReducer][MoveFuncDefToDeclNoParam] Found matches: 1 in transformation MoveFuncDefToDeclNoParam
+00:00 INFO FixPt[5][FineGritLatraReducer][MoveFuncDefToDeclNoParam] Exception: There must be at least one match for this transformation MoveFuncDefToDeclNoParam
+00:00 INFO FixPt[5][FineGritLatraReducer][MoveFuncDefToDeclNoParam2] Found matches: 0 in transformation MoveFuncDefToDeclNoParam2
+00:00 INFO FixPt[5][FineGritLatraReducer][SimplifyComma] Found matches: 0 in transformation SimplifyComma
+00:00 INFO FixPt[5][FineGritLatraReducer][TypeDefTransform] Found matches: 0 in transformation TypeDefTransform
+00:00 INFO FixPt[5][FineGritLatraReducer][EmptyStructToInt] Found matches: 0 in transformation EmptyStructToInt
+00:00 INFO FixPt[5][FineGritLatraReducer][RemoveAssignment] Found matches: 0 in transformation RemoveAssignment
+00:00 INFO FixPt[5][FineGritLatraReducer][RemoveAddrTaken] Found matches: 0 in transformation RemoveAddrTaken
+00:00 INFO FixPt[5][FineGritLatraReducer][ReplaceArrayAccessWithIndex] Found matches: 0 in transformation ReplaceArrayAccessWithIndex
+00:00 INFO FixPt[5][FineGritLatraReducer][SimplifyUnionDecl] Found matches: 0 in transformation SimplifyUnionDecl
+00:00 INFO FixPt[5][FineGritLatraReducer][SimplifyStructDecl] Found matches: 0 in transformation SimplifyStructDecl
+00:00 INFO FixPt[5][FineGritLatraReducer][ReplaceDefByDecl] Found matches: 0 in transformation ReplaceDefByDecl
+00:00 INFO FixPt[5][FineGritLatraReducer][CombineLocalVarDecl] Found matches: 0 in transformation CombineLocalVarDecl
+00:00 INFO FixPt[5][FineGritLatraReducer][UnifyFunctionDecl] Found matches: 0 in transformation UnifyFunctionDecl
+00:00 INFO FixPt[5][FineGritLatraReducer] Fixpoint iteration finished, delete 0 tokens, ratio=14/158=8.86%
+00:00 INFO The history of the reducer invocation.
+----------------------- Reduction History and Statistics -----------------------
+----------------------------------- History ------------------------------------
+ID              Reducer #Tokens #Chars #NonDeletions
+ 0    node_priority-dfs    -141   -334             0
+ 1  token_canonicalizer       0      0             0
+ 2 FineGritLatraReducer       1      1             1
+ 3    node_priority-dfs      -4     -6             0
+ 4 FineGritLatraReducer       0      0             0
+
+----------------------------------- Summary ------------------------------------
+             Reducer Times #Tokens #Chars
+   node_priority-dfs     2    -145   -340
+ token_canonicalizer     1       0      0
+FineGritLatraReducer     2       1      1
+------------------------------------- End --------------------------------------
+
+
+00:00 INFO Reduction ended at 14:55:58 2026/03/24
+00:00 INFO Elapsed time is 15 seconds
+00:00 INFO Removed 144 token(s). Reduction ratio is 14/158=8.86%
+00:00 INFO Test script execution count: 78
